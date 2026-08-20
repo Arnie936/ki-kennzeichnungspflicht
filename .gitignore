@@ -1,0 +1,6 @@
+# Lokale Quelldateien (fremde Video-Transkripte, nicht zur Veroeffentlichung)
+*.txt
+
+# OS / Editor
+Thumbs.db
+.DS_Store
